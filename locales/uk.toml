@@ -1,0 +1,85 @@
+# Ukrainian strings for the module's own screens.
+#
+# `[module]` is read by the *host* for the card and the tab; everything else is
+# read by the module for its own screens.
+
+[module]
+title = "Встановлені програми парку"
+description = "Показує програми, встановлені на хостах парку CrowdStrike, через RTR — реєстр видалення у Windows, пакетні менеджери в Linux, застосунки в macOS."
+
+[ui]
+title = "Встановлені програми парку"
+subtitle = "Що встановлено на кожному хості, зчитано через RTR — реєстр видалення у Windows, пакетні менеджери в Linux."
+fetch_hosts = "Отримати хости"
+scan_selected = "Сканувати вибрані"
+scan_all = "Сканувати всі"
+stop = "Зупинити"
+search = "Пошук"
+search_hint = "назва, видавець, версія…"
+filter = "Фільтрувати"
+reachable = "Доступні хости ({n}) — позначте ті, які сканувати"
+no_reachable = "Доступних хостів немає. Для RTR хост має бути в мережі."
+scanned = "Проскановано ({n}) — подвійний клік на хості відкриє його програми"
+open_host = "Відкрити програми"
+not_scanned = "Не проскановано ({n})"
+col_host = "Хост"
+col_why = "Причина"
+shown_of = "показано {shown} з {total}"
+no_match = "Нічого не знайдено."
+
+[state]
+queued = "очікує"
+scanning = "сканування…"
+done = "готово"
+failed = "помилка"
+stopped = "зупинено"
+skipped = "ОС не підтримується"
+failed_why = "помилка — {why}"
+
+[status]
+reachable = "Доступних хостів: {n}"
+fetch_failed = "не вдалося отримати список: {err}"
+none_selected = "не вибрано жодного хоста — позначте хоча б один"
+already_running = "сканування вже триває"
+starting = "сканування {n} хост(ів)…"
+progress = "сканування — {done} з {total} готово, програм поки що: {items}"
+scanned = "проскановано хостів: {n}"
+items = "програм: {n}"
+failed = "з помилкою: {n}"
+stopped = "зупинено: {n}"
+unsupported = "не підтримується: {n}"
+stopping = "зупиняємо — хости, вже в роботі, завершаться"
+
+[host]
+unknown = "Цього хоста немає в останньому скануванні."
+summary = "програм: {n}"
+nothing = "Програм не виявлено."
+
+[col]
+name = "Назва"
+version = "Версія"
+publisher = "Видавець"
+source = "Джерело"
+scope = "Область"
+location = "Розташування"
+
+[program]
+about = "Про програму"
+gone = "Цієї програми вже немає в останньому скануванні."
+window = "Програма"
+unnamed = "(без назви)"
+host = "Хост"
+publisher = "Видавець"
+installed_for = "Встановлено для"
+known_from = "Відомо з"
+location = "Розташування"
+falcon_id = "Ідентифікатор хоста Falcon"
+
+[ui2]
+col_programs = "Програм"
+col_machine = "Для всієї машини"
+col_user = "Для користувача"
+
+[note]
+truncated = "понад {n} програм — список скорочено"
+empty = "хост не повідомив про встановлені програми"
