@@ -81,6 +81,19 @@ and takes minutes, which is not something another module should set off by askin
 a question. The `name` filter is the question a banlist or a vulnerability check
 actually asks.
 
+## Reports
+
+With a report provider installed — the
+[`report`](https://github.com/CRC-BARRACUDA/limen-report) module — a **Make
+Report** button appears: on the fleet screen for the last scan, with a line per
+host that was read — how many programs, machine-wide and per user — and a list
+of the hosts that were not; and in a host's tab for that host alone, every
+program its tab shows, filter included.
+
+The button opens the provider's preview. What the document is, the ground it is
+printed on and whether it is signed with your OpenPGP key are chosen there. A
+host's report is filed under the host's name.
+
 ## Licence
 
 GPL-3.0-or-later.
