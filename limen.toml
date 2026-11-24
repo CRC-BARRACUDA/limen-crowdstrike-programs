@@ -1,7 +1,7 @@
 [module]
 name = "crowdstrike-programs"
 display_name = "Fleet installed programs"
-version = "0.1.0"
+version = "0.2.0"
 language = "python"
 entry = "main.py"
 description = "List the programs installed on CrowdStrike fleet hosts over RTR — the uninstall registry on Windows, the package managers on Linux, the app bundles on macOS."
