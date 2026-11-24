@@ -82,3 +82,22 @@ col_user = "Per user"
 [note]
 truncated = "more than {n} programs — list cut short"
 empty = "the host reported no installed programs"
+
+# The report, when a report provider is installed.
+[report]
+make = "Make Report"
+title = "Fleet Installed Programs Report"
+title_host = "Installed Programs Report"
+subtitle_fleet = "{hosts} host(s) · {n} program(s)"
+subtitle_host = "{host} · {n} program(s)"
+hosts = "Hosts ({n})"
+programs = "Programs ({n})"
+by_source = "Programs by source"
+line_hosts = "Hosts read: {n}"
+line_programs = "Programs: {n}"
+line_machine = "Machine-wide: {n}"
+line_user = "Per user: {n}"
+line_not_read = "Hosts not read: {n}"
+nothing = "Nothing has been scanned yet."
+written = "Report written"
+failed = "Couldn't build the report"
